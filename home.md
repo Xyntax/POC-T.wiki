@@ -9,4 +9,4 @@
 * 支持第三方搜索引擎API(已完成ZoomEye/Shodan/Google)  
 * PoC库更新中
    
-![banner.png](https://github.com/Xyntax/POC-T/blob/master/doc/banner.png) 
+![banner.png](https://github.com/Xyntax/POC-T/blob/2.0/doc/banner.png) 
